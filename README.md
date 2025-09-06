@@ -1,0 +1,1 @@
+# mg_kitchen_generator
